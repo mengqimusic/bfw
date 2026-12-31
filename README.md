@@ -15,6 +15,6 @@ The new firmware could turn your Wingie2 into a self-contained instrument capabl
 
 ## 刷机 Flash your Wingie2
 
-使用右侧 Release 中的上传包进行操作
+前往 [Releases (v1.0)](https://github.com/mengqimusic/bfw/releases/tag/v1.0) 下载 `Blippoo_for_Wingie_upload_pack.zip`，按发布页说明刷入小羽二代；中英文说明书与 `Blippoocon.amxd` 也在该页面提供下载。
 
-Use the upload pack in the Release section to the right.
+Download `Blippoo_for_Wingie_upload_pack.zip` from [Releases (v1.0)](https://github.com/mengqimusic/bfw/releases/tag/v1.0) and follow the instructions on the release page. The Chinese/English manuals and `Blippoocon.amxd` are also available there.
